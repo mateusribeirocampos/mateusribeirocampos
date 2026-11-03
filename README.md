@@ -1,6 +1,6 @@
 # Hi there, I'm Mateus Ribeiro de Campos 👋
 
-<div align="center">
+<div align="center" markdown="1">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://mateusrcampos.com.br)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateus-ribeiro-de-campos-6a135331/)
@@ -19,7 +19,7 @@ I build and operate production backend systems with layered architecture, authen
 - **Core stack:** Java · Spring Boot · Spring Security · JPA/Hibernate · PostgreSQL · Docker
 - **Currently improving:** Testing · AWS Cloud · Kubernetes · System Design
 
-<div align="center">
+<div align="center" markdown="1">
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
