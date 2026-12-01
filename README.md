@@ -1,86 +1,72 @@
-# Hi there, I'm Mateus Ribeiro de Campos 👋
+# Mateus Ribeiro de Campos
 
-<div align="center" markdown="1">
+English · [Português](README.pt-BR.md)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://mateusrcampos.com.br)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateus-ribeiro-de-campos-6a135331)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-9317-3215)
+[Portfolio](https://mateusrcampos.com.br) · [LinkedIn](https://www.linkedin.com/in/mateus-ribeiro-de-campos-6a135331) · [Contact](https://mateusrcampos.com.br/contact)
 
-</div>
+I'm a backend developer based in Ouro Fino, Brazil, looking for junior roles with Java and Spring Boot. I build REST APIs and develop my own products, including CVnoAlvo and Defensivo Certo, both available online.
 
-## About Me
+I graduated in Computer Science from Universidade Anhembi Morumbi in January 2026. My professional backend experience includes an internship at Isaac Kennedy from August to November 2025, working with Node.js and TypeScript on a payments platform.
 
-Backend Developer focused on **Java, Spring Boot, PostgreSQL, Docker, and secure REST APIs**.
+Before moving into software development, I worked in scientific research, including at INRAE in France, where I used Python and R for data analysis.
 
-I build and operate production backend systems with layered architecture, authentication/authorization, and cloud deployment. I also have a multidisciplinary background in scientific research, which strengthened my analytical thinking, experimentation, and problem-solving skills.
+## Technologies I use
 
-- **In production:** [CVnoAlvo](https://cvnoalvo.com.br) — AI-powered resume-tailoring SaaS I designed, built, and operate end-to-end
-- **Open to:** Junior Backend Java Developer / Backend Software Engineer
-- **Core stack:** Java · Spring Boot · Spring Security · JPA/Hibernate · PostgreSQL · Docker
-- **Currently improving:** Testing · AWS Cloud · Kubernetes · System Design
+- Java 21, Spring Boot, Spring Security, JPA/Hibernate and PostgreSQL.
+- JUnit, Mockito, MockMvc and Testcontainers for automated tests; GitHub Actions for CI and Docker for deployment.
+- Node.js and TypeScript for backend development, with NestJS, Prisma and Jest in my portfolio application. React and Next.js for interfaces.
 
-<div align="center" markdown="1">
+I completed the Java Spring Expert and Java Spring Professional courses at DevSuperior. I'm currently studying AWS, Kubernetes and system design.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+## Selected projects
 
-</div>
+### DSCommerce
 
----
+An e-commerce REST API built with Java and Spring Boot. The source code is public, including tests and instructions for running it locally. I started it during the DevSuperior Spring Boot Professional course and continued adding features and fixing problems beyond the coursework.
 
-## Featured Projects
+- OAuth2/JWT authentication, persistent refresh-token rotation and access rules for admins and resource owners.
+- Unit, controller and integration tests with JUnit, Mockito and MockMvc. GitHub Actions runs Maven verification and builds the Docker image.
+- Flyway database migrations and OpenAPI documentation. I also replaced N+1 queries in the login flow with a single query.
 
-### 🚀 CVnoAlvo — SaaS in Production
+[Backend](https://github.com/mateusribeirocampos/project-spring-boot-dscommerce) · [Frontend](https://github.com/mateusribeirocampos/dscommerce-frontend) · [Demo](https://dscommerce-frontend.vercel.app/catalogo) · [OpenAPI specification](https://github.com/mateusribeirocampos/project-spring-boot-dscommerce/blob/main/docs/openapi.json) · [API](https://project-spring-boot-dscommerce.onrender.com/products)
 
-AI-powered resume-tailoring platform: job-fit analysis, ATS-safe generation, subscription plans, and LGPD compliance. Designed, built, and operated end-to-end by me.
+The API runs on Render's free tier and may take a few minutes to respond after inactivity.
 
-**Java · Spring Boot · PostgreSQL · Next.js/TypeScript · LLM integration · Docker**
+### CVnoAlvo
 
-🌐 [cvnoalvo.com.br](https://cvnoalvo.com.br) · 🔒 Private repository (commercial product)
+My resume-tailoring product, built with Java, Spring Boot, PostgreSQL and Next.js. It compares a resume with a job opening and generates PDF and DOCX versions formatted for applicant tracking systems (ATS).
 
-### ⭐ DSCommerce — Main Portfolio Project (open source)
+I develop and operate the application. It integrates the OpenAI API for document generation and Stripe for subscription payments. Generation jobs run asynchronously, with usage tracking and monitoring through Prometheus and Grafana.
 
-Enterprise e-commerce REST API built with **Java, Spring Boot, Spring Security, PostgreSQL, and Docker**, featuring **JWT/OAuth2 authentication, RBAC, validation, JPA domain modeling, pagination, and production deployment**. Fully open — code, architecture, and live environment available for review.
+[Product](https://cvnoalvo.com.br) · [Project details](https://mateusrcampos.com.br/projects#cvnoalvo)
 
-[🔗 Backend](https://github.com/mateusribeirocampos/project-spring-boot-dscommerce) · [🎨 Frontend](https://github.com/mateusribeirocampos/dscommerce-frontend) · [🌐 Live Demo](https://dscommerce-frontend.vercel.app/catalogo) · [📡 API](https://project-spring-boot-dscommerce.onrender.com/products)
+The repository is private because this is a commercial product.
 
-*Free-tier hosting — the API may take a few minutes to wake on first load.*
+### Defensivo Certo
 
-### 📋 SYSMP — Real-Time Management System
+A web application for searching registered crop protection products using official AGROFIT data obtained through the Embrapa AgroAPI. It brings my background in agronomy into a software project.
 
-Full-stack management system built with **TypeScript, React, Node.js, Express, Socket.io, and JWT**, focused on real-time updates and authenticated workflows.
+The backend is a modular monolith built with Java and Spring Boot, with PostgreSQL and a Next.js frontend. I implemented weekly catalog synchronization with caching and change detection. Integration tests use Testcontainers with a real PostgreSQL database, including concurrent session-limit and rate-limit scenarios.
 
-[🔗 Repository](https://github.com/mateusribeirocampos/sysmp) · [🌐 Live Demo](https://sysmp.vercel.app/login)
+[Product](https://defensivocerto.com.br) · [Project details](https://mateusrcampos.com.br/projects#defensivo-certo)
 
-### 📱 Dragenda
+The repository is private.
 
-Medical scheduling application built with **React Native, React, Node.js, and SQLite**, designed for cross-platform appointment management.
+### Personal portfolio
 
-[🔗 Repository](https://github.com/mateusribeirocampos/dragenda) · [🌐 Live Demo](https://dragenda.vercel.app/)
+The site has a Next.js frontend in English and Portuguese and a NestJS API with Prisma and PostgreSQL. The backend handles contact messages, resume downloads and page-view analytics, with JWT authentication for administrative access, input validation and rate limiting. Tests use Jest and Supertest.
 
-### 🌿 Santa Rita
+[Repository](https://github.com/mateusribeirocampos/portfolio) · [Website](https://mateusrcampos.com.br)
 
-Community platform built with **TypeScript, React, PostgreSQL, and Node.js**, focused on communication, events, and organization workflows.
+## Other projects
 
-[🔗 Repository](https://github.com/mateusribeirocampos/santarita) · [🌐 Live Demo](https://igrejasantaritaourofino.vercel.app/)
+| Project | What I built | Links |
+| --- | --- | --- |
+| SYSMP | Document handoff and deadline management with React, Express, PostgreSQL, JWT and Socket.io updates. | [Code](https://github.com/mateusribeirocampos/sysmp) · [Demo](https://sysmp.vercel.app/login) |
+| Dragenda | Medical appointment scheduling with React, a React Native mobile client and a Node.js/Express API using SQLite. | [Code](https://github.com/mateusribeirocampos/dragenda) · [Web demo](https://dragenda.vercel.app/) |
+| Santa Rita | Church website and content administration with React, TypeScript, Express, Prisma and PostgreSQL. | [Code](https://github.com/mateusribeirocampos/santarita) · [Website](https://igrejasantaritaourofino.vercel.app/) |
+| Spring Boot CRUD API | An earlier e-commerce API covering CRUD operations, JPA relationships and environment configuration. | [Code](https://github.com/mateusribeirocampos/spring-boot-crud-api-template) · [API](https://spring-boot-ecommerce-api.onrender.com/products) |
 
----
+The CRUD API also uses Render's free tier and may be slow to respond after inactivity.
 
-## Additional Projects
-
-### 📦 Spring Boot CRUD API Template
-
-Reusable REST API template built with **Java, Spring Boot, JPA/Hibernate, PostgreSQL, and Docker**, highlighting layered architecture, CRUD operations, and environment-based configuration.
-
-[🔗 Repository](https://github.com/mateusribeirocampos/spring-boot-crud-api-template) · [📡 API](https://spring-boot-ecommerce-api.onrender.com/products)
-
-*Free-tier hosting — the API may take 1–2 minutes to wake on first load.*
-
----
-2026
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=mateusribeirocampos&theme=0)](https://git-wrapped.com/profiles/mateusribeirocampos)
+My scientific publications are listed on [ORCID](https://orcid.org/0000-0001-9317-3215).
