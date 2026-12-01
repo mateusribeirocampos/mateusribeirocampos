@@ -80,3 +80,7 @@ Reusable REST API template built with **Java, Spring Boot, JPA/Hibernate, Postgr
 [🔗 Repository](https://github.com/mateusribeirocampos/spring-boot-crud-api-template) · [📡 API](https://spring-boot-ecommerce-api.onrender.com/products)
 
 *Free-tier hosting — the API may take 1–2 minutes to wake on first load.*
+
+---
+2026
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=mateusribeirocampos&theme=0)](https://git-wrapped.com/profiles/mateusribeirocampos)
