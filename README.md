@@ -6,7 +6,7 @@ English · [Português](README.pt-BR.md)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateus-ribeiro-de-campos-6a135331)
 [![Contact](https://img.shields.io/badge/Contact-4285F4?style=for-the-badge&logo=maildotru&logoColor=white)](https://mateusrcampos.com.br/contact)
 
-I'm a backend developer looking for junior roles with Java and Spring Boot. I build REST APIs and run my own products, CVnoAlvo and Defensivo Certo.
+I'm a backend developer looking for junior roles with Java and Spring Boot. I build REST APIs and run two products of my own in production, CVnoAlvo and Defensivo Certo.
 
 I graduated in Computer Science from Universidade Anhembi Morumbi in January 2026. During my internship at Isaac Kennedy, from August to November 2025, I worked on a payments platform with Node.js and TypeScript.
 
@@ -16,13 +16,31 @@ I graduated in Computer Science from Universidade Anhembi Morumbi in January 202
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
 ## Selected projects
+
+CVnoAlvo and Defensivo Certo keep their production code private for security. Each has a public showcase repository with its architecture, technical decisions and selected code samples.
+
+In both products, implementation is carried out by specialized AI agents, following written specs and acceptance criteria. I direct the work, review it and make the decisions.
+
+### CVnoAlvo
+
+A product I run in production, built with Java, Spring Boot, PostgreSQL and Next.js. It tailors resumes to job openings, with safeguards against inventing experience or skills, and generates PDF/DOCX documents formatted for applicant tracking systems (ATS). It integrates the OpenAI API and payments through Stripe and Pix, with asynchronous generation jobs and usage monitoring through Prometheus and Grafana.
+
+[Product](https://cvnoalvo.com.br) · [Showcase](https://github.com/mateusribeirocampos/cvnoalvo-showcase#readme) · [Architecture](https://github.com/mateusribeirocampos/cvnoalvo-showcase/blob/main/ARCHITECTURE.md) · [Decisions](https://github.com/mateusribeirocampos/cvnoalvo-showcase/tree/main/docs) · [Code samples](https://github.com/mateusribeirocampos/cvnoalvo-showcase/tree/main/code-samples) · [Technical details](https://mateusrcampos.com.br/projects#cvnoalvo)
+
+### Defensivo Certo
+
+An agricultural product search application that draws on my agronomy background. It uses official AGROFIT data obtained through the Embrapa AgroAPI, with a modular Java/Spring Boot backend, PostgreSQL and Next.js. It has weekly catalog synchronization with change detection, and tests of concurrent session limits and rate limiting against real PostgreSQL using Testcontainers.
+
+[Product](https://defensivocerto.com.br) · [Showcase](https://github.com/mateusribeirocampos/defensivo-certo-showcase#readme) · [Architecture](https://github.com/mateusribeirocampos/defensivo-certo-showcase/blob/main/ARCHITECTURE.md) · [Decisions](https://github.com/mateusribeirocampos/defensivo-certo-showcase/tree/main/docs) · [Code samples](https://github.com/mateusribeirocampos/defensivo-certo-showcase/tree/main/code-samples) · [Technical details](https://mateusrcampos.com.br/projects#defensivo-certo)
 
 ### DSCommerce
 
@@ -31,22 +49,6 @@ An e-commerce REST API I started during DevSuperior's Java Spring Professional c
 [Backend](https://github.com/mateusribeirocampos/project-spring-boot-dscommerce) · [Frontend](https://github.com/mateusribeirocampos/dscommerce-frontend) · [Demo](https://dscommerce-frontend.vercel.app/catalogo) · [OpenAPI](https://github.com/mateusribeirocampos/project-spring-boot-dscommerce/blob/main/docs/openapi.json) · [API](https://project-spring-boot-dscommerce.onrender.com/products)
 
 The API uses Render's free tier and may take a few minutes to respond after inactivity.
-
-### CVnoAlvo
-
-A product I develop and operate with Java, Spring Boot, PostgreSQL and Next.js. It compares resumes with job openings and generates PDF/DOCX documents formatted for applicant tracking systems (ATS). I integrated the OpenAI API and Stripe subscriptions, with asynchronous generation jobs and usage monitoring through Prometheus and Grafana.
-
-[Product](https://cvnoalvo.com.br) · [Technical details](https://mateusrcampos.com.br/projects#cvnoalvo)
-
-Private repository (commercial product).
-
-### Defensivo Certo
-
-An agricultural product search application that draws on my agronomy background. It uses official AGROFIT data obtained through the Embrapa AgroAPI, with a modular Java/Spring Boot backend, PostgreSQL and Next.js. I implemented weekly catalog synchronization with change detection and tested concurrent session limits and rate limiting against real PostgreSQL using Testcontainers.
-
-[Product](https://defensivocerto.com.br) · [Technical details](https://mateusrcampos.com.br/projects#defensivo-certo)
-
-Private repository.
 
 ### Personal portfolio
 
