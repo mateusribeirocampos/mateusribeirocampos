@@ -1,5 +1,4 @@
 # Mateus Ribeiro de Campos
-[マテウス・カンポス](https://mateusrcampos.com.br)
 
 English · [Português](README.pt-BR.md)
 
