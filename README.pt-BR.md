@@ -11,7 +11,7 @@ Sou desenvolvedor backend e busco uma oportunidade júnior com Java e Spring Boo
 
 Concluí Ciência da Computação na Universidade Anhembi Morumbi em janeiro de 2026. No estágio na Isaac Kennedy, de agosto a novembro de 2025, trabalhei em uma plataforma de pagamentos com Node.js e TypeScript.
 
-Antes de migrar para software, fiz doutorado em Entomologia e trabalhei como pesquisador no INRAE, na França. Lá automatizei a extração e a limpeza de dados com Python e R, o que reduziu em 50% o tempo de processamento manual.
+Antes de migrar para software, fiz doutorado em Entomologia e trabalhei como pesquisador no INRAE, na França. Lá automatizei a extração e a limpeza de dados de ensaios biológicos com Python e R.
 
 ## Tecnologias que uso
 
@@ -41,7 +41,7 @@ Produto que mantenho em produção, feito com Java, Spring Boot, PostgreSQL e Ne
 
 ### Defensivo Certo
 
-Aplicação para consulta de defensivos agrícolas em que aproveito minha formação em Agronomia. Usa dados oficiais do AGROFIT obtidos pela Embrapa AgroAPI, com backend modular Java/Spring Boot, PostgreSQL e Next.js. Conta com sincronização semanal do catálogo com detecção de alterações e testes de concorrência no limite de sessões e no limitador de requisições com Testcontainers e PostgreSQL real.
+Aplicação para consulta de defensivos agrícolas em que aproveito minha formação em Agronomia. Usa dados oficiais do AGROFIT obtidos pela Embrapa AgroAPI, com backend modular Java/Spring Boot, PostgreSQL e Next.js. Conta com sincronização semanal do catálogo com detecção de alterações e testes de concorrência no limite de sessões, com Testcontainers e PostgreSQL real, e no limitador de requisições.
 
 [Produto](https://defensivocerto.com.br) · [Showcase](https://github.com/mateusribeirocampos/defensivo-certo-showcase/blob/main/README.pt-BR.md) · [Arquitetura](https://github.com/mateusribeirocampos/defensivo-certo-showcase/blob/main/ARCHITECTURE.md) · [Decisões](https://github.com/mateusribeirocampos/defensivo-certo-showcase/tree/main/docs) · [Trechos de código](https://github.com/mateusribeirocampos/defensivo-certo-showcase/tree/main/code-samples) · [Detalhes técnicos](https://mateusrcampos.com.br/pt-BR/projects#defensivo-certo)
 

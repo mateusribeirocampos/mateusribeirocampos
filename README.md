@@ -11,7 +11,7 @@ I'm a backend developer looking for junior roles with Java and Spring Boot. I bu
 
 I graduated in Computer Science from Universidade Anhembi Morumbi in January 2026. During my internship at Isaac Kennedy, from August to November 2025, I worked on a payments platform with Node.js and TypeScript.
 
-Before moving into software, I completed a PhD in Entomology and worked as a researcher at INRAE in France. There I automated data extraction and cleaning with Python and R, which cut manual processing time by 50%.
+Before moving into software, I completed a PhD in Entomology and worked as a researcher at INRAE in France. There I automated the extraction and cleaning of biological assay data with Python and R.
 
 ## Technologies I use
 
@@ -41,7 +41,7 @@ A product I run in production, built with Java, Spring Boot, PostgreSQL and Next
 
 ### Defensivo Certo
 
-An agricultural product search application that draws on my agronomy background. It uses official AGROFIT data obtained through the Embrapa AgroAPI, with a modular Java/Spring Boot backend, PostgreSQL and Next.js. It has weekly catalog synchronization with change detection, and tests of concurrent session limits and rate limiting against real PostgreSQL using Testcontainers.
+An agricultural product search application that draws on my agronomy background. It uses official AGROFIT data obtained through the Embrapa AgroAPI, with a modular Java/Spring Boot backend, PostgreSQL and Next.js. It has weekly catalog synchronization with change detection. Concurrency tests cover the session limit, against real PostgreSQL using Testcontainers, and the rate limiter.
 
 [Product](https://defensivocerto.com.br) · [Showcase](https://github.com/mateusribeirocampos/defensivo-certo-showcase#readme) · [Architecture](https://github.com/mateusribeirocampos/defensivo-certo-showcase/blob/main/ARCHITECTURE.md) · [Decisions](https://github.com/mateusribeirocampos/defensivo-certo-showcase/tree/main/docs) · [Code samples](https://github.com/mateusribeirocampos/defensivo-certo-showcase/tree/main/code-samples) · [Technical details](https://mateusrcampos.com.br/projects#defensivo-certo)
 
