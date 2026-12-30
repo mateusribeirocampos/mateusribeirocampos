@@ -5,6 +5,7 @@ Português · [English](README.md)
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=aboutdotme&logoColor=white)](https://mateusrcampos.com.br/pt-BR)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateus-ribeiro-de-campos-6a135331)
 [![Contato](https://img.shields.io/badge/Contato-4285F4?style=for-the-badge&logo=maildotru&logoColor=white)](https://mateusrcampos.com.br/pt-BR/contact)
+[![マテウス・カンポス](https://img.shields.io/badge/%E3%83%9E%E3%83%86%E3%82%A6%E3%82%B9%E3%83%BB%E3%82%AB%E3%83%B3%E3%83%9D%E3%82%B9-4285F4?style=for-the-badge&logo=maildotru&logoColor=white)](https://mateusrcampos.com.br/pt-BR)
 
 Sou desenvolvedor backend e busco uma oportunidade júnior com Java e Spring Boot. Desenvolvo APIs REST e mantenho em produção dois produtos próprios, CVnoAlvo e Defensivo Certo.
 
