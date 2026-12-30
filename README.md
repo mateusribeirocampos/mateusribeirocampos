@@ -11,6 +11,8 @@ I'm a backend developer looking for junior roles with Java and Spring Boot. I bu
 
 I graduated in Computer Science from Universidade Anhembi Morumbi in January 2026. During my internship at Isaac Kennedy, from August to November 2025, I worked on a payments platform with Node.js and TypeScript.
 
+Before moving into software, I completed a PhD in Entomology and worked as a researcher at INRAE in France. There I automated data extraction and cleaning with Python and R, which cut manual processing time by 50%.
+
 ## Technologies I use
 
 ![Java 21](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -29,7 +31,7 @@ I graduated in Computer Science from Universidade Anhembi Morumbi in January 202
 
 CVnoAlvo and Defensivo Certo keep their production code private for security. Each has a public showcase repository with its architecture, technical decisions and selected code samples.
 
-In both products, implementation is carried out by specialized AI agents, following written specs and acceptance criteria. I direct the work, review it and make the decisions.
+In both products, I direct the work, review it and make the decisions. Implementation is carried out by specialized AI agents, following written specs and acceptance criteria.
 
 ### CVnoAlvo
 
@@ -45,7 +47,7 @@ An agricultural product search application that draws on my agronomy background.
 
 ### DSCommerce
 
-An e-commerce REST API I started during DevSuperior's Java Spring Professional course and continued developing independently. I implemented OAuth2/JWT with persistent refresh-token rotation, Flyway migrations and tests with JUnit, Mockito and MockMvc. I also removed N+1 queries from login. GitHub Actions runs Maven verification and builds the Docker image.
+An e-commerce REST API that started in DevSuperior's Java Spring Professional course with the basics: CRUD, access roles and OAuth2/JWT login. As I learned new technologies, I added features that made sense for the project: Flyway migrations, password recovery by email, persistent refresh-token rotation and order-confirmation emails through a RabbitMQ queue. I also removed N+1 queries from login. Tests use JUnit, Mockito, MockMvc and Testcontainers. GitHub Actions runs Maven verification and builds the Docker image.
 
 [Backend](https://github.com/mateusribeirocampos/project-spring-boot-dscommerce) · [Frontend](https://github.com/mateusribeirocampos/dscommerce-frontend) · [Demo](https://dscommerce-frontend.vercel.app/catalogo) · [OpenAPI](https://github.com/mateusribeirocampos/project-spring-boot-dscommerce/blob/main/docs/openapi.json) · [API](https://project-spring-boot-dscommerce.onrender.com/products)
 
@@ -72,6 +74,6 @@ The CRUD API also uses Render's free tier and may be slow after inactivity.
 
 I completed Java Spring Expert and Java Spring Professional at DevSuperior. I'm studying AWS, Kubernetes and system design.
 
-Before software development, I worked in scientific research at INRAE in France, using Python and R for data analysis. My publications are listed on ORCID.
+My scientific publications are listed on ORCID.
 
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-9317-3215)

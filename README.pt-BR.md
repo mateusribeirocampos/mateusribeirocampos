@@ -11,6 +11,8 @@ Sou desenvolvedor backend e busco uma oportunidade júnior com Java e Spring Boo
 
 Concluí Ciência da Computação na Universidade Anhembi Morumbi em janeiro de 2026. No estágio na Isaac Kennedy, de agosto a novembro de 2025, trabalhei em uma plataforma de pagamentos com Node.js e TypeScript.
 
+Antes de migrar para software, fiz doutorado em Entomologia e trabalhei como pesquisador no INRAE, na França. Lá automatizei a extração e a limpeza de dados com Python e R, o que reduziu em 50% o tempo de processamento manual.
+
 ## Tecnologias que uso
 
 ![Java 21](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -29,7 +31,7 @@ Concluí Ciência da Computação na Universidade Anhembi Morumbi em janeiro de 
 
 O código de produção do CVnoAlvo e do Defensivo Certo é privado por segurança. Cada um tem um repositório público de demonstração com a arquitetura, as decisões técnicas e trechos selecionados de código.
 
-Nos dois produtos, a implementação é feita por agentes de IA especializados, a partir de especificações e critérios de aceite escritos. Eu direciono o trabalho, reviso e tomo as decisões.
+Nos dois produtos, eu direciono o trabalho, reviso e tomo as decisões. A implementação é feita por agentes de IA especializados, a partir de especificações e critérios de aceite escritos.
 
 ### CVnoAlvo
 
@@ -45,7 +47,7 @@ Aplicação para consulta de defensivos agrícolas em que aproveito minha forma�
 
 ### DSCommerce
 
-API REST de e-commerce que comecei no curso Java Spring Professional da DevSuperior e continuei desenvolvendo por conta própria. Implementei OAuth2/JWT com rotação de refresh tokens persistidos, migrações Flyway e testes com JUnit, Mockito e MockMvc. Também eliminei consultas N+1 no login. O GitHub Actions executa a verificação Maven e o build da imagem Docker.
+API REST de e-commerce que começou no curso Java Spring Professional da DevSuperior com o básico: CRUD, perfis de acesso e login com OAuth2/JWT. À medida que aprendia novas tecnologias, fui acrescentando recursos que faziam sentido para o projeto: migrações Flyway, recuperação de senha por e-mail, rotação de refresh tokens persistidos e envio da confirmação de pedido por uma fila no RabbitMQ. Também eliminei consultas N+1 no login. Os testes usam JUnit, Mockito, MockMvc e Testcontainers. O GitHub Actions executa a verificação Maven e o build da imagem Docker.
 
 [Backend](https://github.com/mateusribeirocampos/project-spring-boot-dscommerce) · [Frontend](https://github.com/mateusribeirocampos/dscommerce-frontend) · [Demo](https://dscommerce-frontend.vercel.app/catalogo) · [OpenAPI](https://github.com/mateusribeirocampos/project-spring-boot-dscommerce/blob/main/docs/openapi.json) · [API](https://project-spring-boot-dscommerce.onrender.com/products)
 
@@ -72,6 +74,6 @@ A API CRUD também usa o plano gratuito do Render e pode demorar após um perío
 
 Concluí Java Spring Expert e Java Spring Professional na DevSuperior. Atualmente estudo AWS, Kubernetes e projeto de sistemas.
 
-Antes de trabalhar com software, atuei em pesquisa científica no INRAE, na França, usando Python e R para análise de dados. Minhas publicações estão no ORCID.
+Minhas publicações científicas estão no ORCID.
 
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-9317-3215)
